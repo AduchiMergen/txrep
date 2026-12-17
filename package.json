@@ -5,7 +5,10 @@
   "main": "build/main/index.js",
   "typings": "build/main/index.d.ts",
   "module": "build/module/index.js",
-  "repository": "https://github.com/stellarguard/txrep",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SunceWallet/txrep.git"
+  },
   "license": "MIT",
   "keywords": [],
   "scripts": {
